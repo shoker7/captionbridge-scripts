@@ -5,10 +5,4 @@
     "file": "game1.db",
     "version": "1"
   }
-  {
-    "id": "game2",
-    "name": "لعبة Mafia 2",
-    "file": "Mafia 2.db",
-    "version": "1"
-  }
 ]
