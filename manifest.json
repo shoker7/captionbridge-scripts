@@ -10,5 +10,11 @@
     "name": "مافيا II — سكريبت عربي",
     "file": "Mafia 2.db",
     "version": "2"
+  },
+  {
+    "id": "shadow of mordor",
+    "name": "shadow of mordor",
+    "file": "som.db",
+    "version": "1"
   }
 ]
