@@ -16,5 +16,11 @@
     "name": "shadow of mordor",
     "file": "som.db",
     "version": "1"
+  },
+  {
+    "id": "assassins_creed_2",
+    "name": "assassins_creed_2",
+    "file": "ac 2",
+    "version": "1"
   }
 ]
