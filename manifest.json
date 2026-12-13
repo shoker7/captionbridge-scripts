@@ -28,5 +28,11 @@
     "name": "Marvel's Spider-Man: Miles Morales",
     "file": "miles_morales.db",
     "version": "1"
+  },
+  {
+    "id": "mafia2",
+  "name": "Mafia II new",
+  "file": "mafia2.db",
+  "version": "1.0",
   }
 ]
